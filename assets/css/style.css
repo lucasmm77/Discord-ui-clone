@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Open Sans;
+    font-size: 1rem;
+}
+
+header{
+    background-image: url(../images/Header\ Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.textoh p{
+    font-family: Open Sans;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+    font-weight: 400;
+    color: white;
+}
+
+h1{
+    font-family: Luckiest Guy;
+    font-size: 2rem;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.botoesh{
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+}
+
+.botoesh button{
+    width: 90vw;
+    height: 3rem;
+    border-radius: 28px;
+    font-size: 1rem;
+}
+
+.escuro{
+    background-color: #23272A;
+    color: white;
+}
+
+main{
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 2.5rem;
+}
+
+.flexgrid{
+    display: flex;
+    flex-direction: column;
+    row-gap: 2.5rem;
+    align-items: center;
+}
+
+.flexgrid img{
+    margin-top: 2.5rem;
+    width: 100%;
+}
+
+h2{
+    font-weight: 800;
+    font-size: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.atencao{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.atencao h2{
+    font-weight: 400;
+    font-size: 2rem;
+    font-family: Luckiest Guy;
+}
+
+.atencao img{
+    width: 100%;
+}
+
+footer{
+    background-color: #23272A;
+    display: flex;
+    height: 7rem;
+    align-items: center;
+    justify-content: center;
+}
+
+footer img{
+    height: 2rem; 
+}
+
+@media screen and (min-width: 600px) and (max-width: 900px) {
+    .botoesh button{
+    width: 70vw;
+}
+
+.atencao img {
+    width: 75vw;
+}
+
+.flexgrid img {
+    width: 70vw;
+}
+}
+
+@media screen and (min-width: 900px) {
+    h1{
+        font-size: 3.5rem;
+        width: 40vw;
+        margin: auto;
+    }
+
+    header .textoh{
+        text-align: center;
+        max-width: 757px;
+    }
+
+    header .botoesh{
+        flex-direction: row;
+        max-width: 502px;
+        column-gap: 1rem;
+    }
+
+    main{
+        padding: 3vh 10vw 7vh 10vw;
+    }
+
+    main .flexgrid{
+        display: grid;
+        grid-template-columns: 2fr 1fr 2fr;
+        grid-template-rows: repeat(3, 1fr);
+        grid-template-areas: 
+        "image1 image1 texto1"
+        "texto2 image2 image2"
+        "image3 image3 texto3"
+        ;
+    }
+
+    .flexgrid img{
+        width: 90%;
+    }
+
+    .image1{
+        grid-area: image1;
+    }
+
+    .image2{
+        grid-area: image2;
+    }
+    
+    .image3{
+        grid-area: image3;
+    }
+
+    .texto1{
+        grid-area: texto1;
+    }
+
+    .texto2{
+        grid-area: texto2;
+    }
+
+    .texto3{
+        grid-area: texto3;
+    }
+
+    .atencao img{
+        width: 90%;
+    }
+
+    .flexgrid img{
+    margin-top: 1.5rem;
+    }
+}
